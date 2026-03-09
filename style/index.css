@@ -6,27 +6,103 @@
 
 body{
     font-family: sans-serif;
-    background-color: #f5f5f5;
+    background-color: #f1efef;
+    max-width: 500px;
+    margin: 0 auto;
+    
     
 }
 
 .header{
     text-align: left;
-    padding: 40px;
-    max-width: 400px;
-
+    padding: 20px 40px;
+    
 }
 .header-description{
     max-width: 450px;
-    margin: 0 auto;
+    margin: 0;
     color: rgb(167, 166, 166);
-    font-size: 15px;
+    font-size: 12px;
     
 }
 .header-actions{
     max-width: 450px;
     text-align: right;
     margin-top: 20px;
-    
+       
+}
+.plans{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px;
+}
+.plan {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+    background: rgb(251, 249, 249);
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 4px 6px rgba( 0, 0, 0,0.25 );
+
+}
+.plan-price{
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0px;
     
 }
+.plan p{
+    text-align: center;
+}
+.discount{
+    background: rgb(213, 212, 212);
+    padding: 8px;
+    border-radius: 10px;
+    margin-left: 6px;
+    color: black;
+}
+
+
+.plan-btn{
+    display: block;
+    border: none;
+    padding: 14px;
+    border-radius: 15px;
+    background: rgb(73, 73, 209);
+    color: white;
+    font-size: 16px;
+    margin: 20px auto;
+    width: 70%;
+    height: 50px;
+}
+.plan.professional {
+    background: rgb(73, 73, 209);
+    color: white;
+}
+.plan.professional .plan-btn{
+    background: white;
+    color: rgb(73, 73, 209);
+}
+.white {
+    color: black;
+}
+
+
+
+.plan-features{
+    margin-top: 20px;
+    padding-left: 0;
+    width: fit-content;
+    margin: 0 auto;
+    
+}
+.plan-features li{
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.4;
+    list-style: none;
+}
+
